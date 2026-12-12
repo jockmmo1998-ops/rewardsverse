@@ -62,8 +62,8 @@ export function AppSidebar({ open, onClose }: { open?: boolean; onClose?: () => 
     <>
       {open && !isDesktop && <button aria-label="Close navigation" onClick={onClose} className="workspace-sidebar-backdrop" />}
       <aside
-        id="primary-navigation"
-        aria-label="Primary navigation"
+        id="workspace-sidebar"
+        aria-label="Workspace navigation"
         aria-hidden={!isVisible ? true : undefined}
         inert={!isVisible ? true : undefined}
         className={cn('workspace-sidebar', isVisible && 'is-visible')}

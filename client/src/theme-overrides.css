@@ -3302,3 +3302,50 @@ html.dark {
 .reward-os-next-panel p { margin-top: 7px; color: #8d9aa8; font-size: 12px; line-height: 1.5; }
 @media (max-width: 900px) { .reward-os-command-hero { grid-template-columns: 1fr; } .reward-os-command-copy h1 { max-width: 14ch; } }
 @media (max-width: 560px) { .reward-os-command-hero { gap: 20px; min-height: 0; border-radius: 16px; padding: 22px 18px; } .reward-os-command-copy h1 { font-size: 39px; } .reward-os-command-actions > * { flex: 1 1 100%; justify-content: center; } .reward-os-balance-panel strong { font-size: 36px; } }
+
+/* Final workspace alignment pass: one canvas, one spacing system, predictable breakpoints. */
+:root {
+  --rv-bg: #0b1020;
+  --rv-charcoal: #0b1020;
+  --rv-ink: #0b1020;
+  --rv-sidebar: #10182a;
+  --rv-panel: #121d31;
+  --rv-panel-raised: #192842;
+  --rv-panel-soft: #21324e;
+  --rv-line: rgba(164, 180, 206, .14);
+  --rv-line-soft: rgba(164, 180, 206, .08);
+  --rv-text: #f3f7ff;
+  --rv-muted: #9aa9bf;
+  --rv-surface: #121d31;
+  --rv-surface-raised: #192842;
+  --rv-border: rgba(164, 180, 206, .14);
+}
+html, body, #root, .app-shell, .app-shell-background, .app-shell-content { background-color: var(--rv-bg) !important; }
+body, .app-shell-background { background-image: radial-gradient(ellipse at 76% -12%, rgba(99, 230, 190, .1), transparent 40%), linear-gradient(180deg, #0b1020 0%, #0d1424 55%, #0b1020 100%) !important; }
+.app-shell-background { opacity: 1 !important; }
+.workspace-app-shell { background: var(--rv-bg) !important; }
+.workspace-sidebar { background: linear-gradient(180deg, #10182a 0%, #0f1728 100%) !important; border-right-color: rgba(164, 180, 206, .15) !important; }
+.workspace-nav-item.is-active::before { left: 0; top: 10px; height: 23px; }
+.workspace-nav-item.is-active { padding-left: 13px; }
+.workspace-sidebar-head, .workspace-sidebar-foot { border-color: rgba(164, 180, 206, .1) !important; }
+.workspace-balance-card { background: linear-gradient(145deg, rgba(99, 230, 190, .14), rgba(25, 40, 66, .92)) !important; }
+.rv-site-header { position: sticky; top: 0; z-index: 70; background: rgba(11, 16, 32, .9) !important; border-bottom-color: rgba(164, 180, 206, .13) !important; }
+.rv-topbar-inner { width: 100%; padding-inline: clamp(16px, 3vw, 34px); }
+.reward-os-command-hero, .dashboard-page.dashboard-layout-grid .dashboard-metric-card, .offer-marketplace, .provider-rail, .weekly-progress-panel, .rv-offer-shelf, .rv-community-activity, .rv-partner-directory { background: var(--rv-panel) !important; border-color: var(--rv-line) !important; }
+.reward-os-next-panel { background: var(--rv-panel-raised) !important; }
+
+@media (min-width: 1121px) {
+  .workspace-app-content { margin-left: 258px; }
+  .rv-brand-slot { display: none !important; }
+}
+@media (max-width: 1120px) {
+  .workspace-app-content { margin-left: 0; }
+  .rv-brand-slot { display: flex !important; min-width: 0; align-items: center; }
+  .rv-brand-slot .rv-brand { display: none !important; }
+  .rv-mobile-menu-button { display: grid !important; width: 38px; height: 38px; place-items: center; border: 1px solid var(--rv-line); border-radius: 10px; background: rgba(25, 40, 66, .72); color: var(--rv-text); }
+  .rv-mobile-menu-button svg { width: 18px; height: 18px; }
+}
+@media (max-width: 560px) {
+  .rv-topbar-inner { padding-inline: 14px; }
+  .workspace-main-content { min-height: calc(100dvh - 64px); }
+}
