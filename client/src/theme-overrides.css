@@ -3504,3 +3504,83 @@ body, .app-shell-background {
   .dashboard-page.dashboard-layout-grid { padding-inline: 16px !important; }
   .reward-os-command-hero { grid-template-columns: minmax(0, 1fr) !important; }
 }
+
+/* RevU-inspired earn marketplace layer: dark rail, green earning CTA, compact offerwall catalog. */
+.dark, html.dark {
+  color-scheme: dark;
+  --background: #12131b !important;
+  --foreground: #f7f7f8 !important;
+  --card: #20222d !important;
+  --card-foreground: #f7f7f8 !important;
+  --popover: #262936 !important;
+  --popover-foreground: #f7f7f8 !important;
+  --primary: #18df61 !important;
+  --primary-foreground: #07130b !important;
+  --secondary: #272936 !important;
+  --secondary-foreground: #f7f7f8 !important;
+  --muted: #1b1c25 !important;
+  --muted-foreground: #a2a5b1 !important;
+  --accent: #193c27 !important;
+  --accent-foreground: #66f394 !important;
+  --border: #30323e !important;
+  --input: #20222d !important;
+  --ring: #18df61 !important;
+}
+html, body, #root, .app-shell, .app-shell-background, .app-shell-content { background: #12131b !important; color: #f7f7f8 !important; }
+body, .app-shell-background { background-image: none !important; }
+.workspace-app-shell { background: #12131b !important; }
+.workspace-sidebar { background: #191a22 !important; border-right-color: #2a2c36 !important; box-shadow: 8px 0 28px rgba(0,0,0,.12) !important; }
+.workspace-sidebar-head, .workspace-sidebar-foot { border-color: #2a2c36 !important; }
+.workspace-brand .brand-mark { background: #18df61 !important; border-color: #18df61 !important; }
+.workspace-brand > div > span { color: #f7f7f8 !important; }
+.workspace-balance-card { border-color: rgba(24,223,97,.25) !important; background: #202b2a !important; }
+.workspace-balance-label, .workspace-nav-heading, .workspace-build-label { color: #8c909d !important; }
+.workspace-balance-card strong { color: #f7f7f8 !important; }
+.workspace-balance-link { color: #66f394 !important; }
+.workspace-nav-item { color: #a2a5b1 !important; }
+.workspace-nav-item:hover { border-color: #30323e !important; background: #22242e !important; color: #fff !important; }
+.workspace-nav-item.is-active { border-color: rgba(24,223,97,.24) !important; background: #193c27 !important; color: #66f394 !important; }
+.workspace-nav-item.is-active::before { background: #18df61 !important; }
+.workspace-nav-icon { background: #232530 !important; }
+.workspace-nav-item.is-active .workspace-nav-icon { background: #1c6338 !important; }
+.workspace-nav-meta { border-color: rgba(24,223,97,.4) !important; color: #66f394 !important; }
+.workspace-logout { color: #a2a5b1 !important; }
+.workspace-logout:hover { background: #382328 !important; color: #ff8792 !important; }
+.rv-site-header { background: #181920 !important; border-bottom-color: #2a2c36 !important; box-shadow: none !important; }
+.rv-topbar-inner { max-width: none !important; padding-inline: 22px !important; }
+.revu-search-field { display: flex; width: min(380px, 42vw); min-height: 38px; align-items: center; gap: 9px; border: 1px solid #292b36; border-radius: 9px; background: #20222d; padding: 0 12px; color: #7f8492; }
+.revu-search-field svg { width: 15px; height: 15px; flex: 0 0 15px; }
+.revu-search-field input { width: 100%; min-width: 0; border: 0; outline: 0; background: transparent; color: #f7f7f8; font-size: 12px; }
+.revu-search-field input::placeholder { color: #858997; }
+.rv-icon-button, .rv-profile-button { color: #c4c7d0 !important; }
+.rv-icon-button:hover, .rv-profile-button:hover, .rv-profile-button.is-open { border-color: #30323e !important; background: #252733 !important; color: #fff !important; }
+.rv-balance-pill { border-color: rgba(24,223,97,.3) !important; background: #193c27 !important; color: #66f394 !important; }
+.rv-dropdown { border-color: #30323e !important; background: #252733 !important; color: #fff !important; }
+.dashboard-page.dashboard-layout-grid { max-width: 1420px !important; padding-top: 28px !important; }
+.reward-os-command-hero { grid-template-columns: minmax(0,1fr) !important; min-height: 0 !important; border: 0 !important; border-radius: 10px !important; background: linear-gradient(100deg, #19d95d 0%, #18c957 100%) !important; padding: 28px 30px !important; box-shadow: none !important; }
+.reward-os-command-copy h1 { max-width: 20ch !important; color: #07130b !important; font-size: clamp(30px, 3.5vw, 46px) !important; letter-spacing: -.06em !important; }
+.reward-os-command-copy h1 em { color: #07130b !important; }
+.reward-os-kicker { color: #064b22 !important; }
+.reward-os-kicker span { background: #064b22 !important; box-shadow: 0 0 0 5px rgba(6,75,34,.14) !important; }
+.reward-os-command-description { max-width: 50ch !important; color: #0e4925 !important; }
+.reward-os-command-actions { margin-top: 18px !important; }
+.reward-os-primary-action { background: #07130b !important; color: #f7fff9 !important; }
+.reward-os-primary-action:hover { background: #1d2a20 !important; }
+.reward-os-secondary-action { border-color: rgba(7,19,11,.35) !important; color: #07130b !important; }
+.reward-os-command-panels { display: none !important; }
+.dashboard-metrics-grid { display: none !important; }
+.offer-marketplace { border: 0 !important; background: transparent !important; box-shadow: none !important; padding-inline: 0 !important; }
+.rv-verified-feed-heading { align-items: end !important; }
+.rv-verified-feed-heading h2, .rv-offer-shelf-heading h2 { color: #f7f7f8 !important; font-size: 21px !important; }
+.rv-verified-feed-heading p { color: #a2a5b1 !important; }
+.rv-eyebrow { color: #66f394 !important; }
+.offer-search, .hud-search { border-color: #30323e !important; background: #20222d !important; color: #f7f7f8 !important; }
+.filter-pill { border-color: #30323e !important; background: #20222d !important; color: #a2a5b1 !important; }
+.filter-pill-active { border-color: rgba(24,223,97,.5) !important; background: #193c27 !important; color: #66f394 !important; }
+.rv-catalog-offer-grid { grid-template-columns: repeat(auto-fit, minmax(145px, 1fr)) !important; gap: 12px !important; }
+.rv-catalog-offer-grid > * { min-width: 0 !important; border-color: #30323e !important; border-radius: 11px !important; background: #20222d !important; }
+.rv-catalog-offer-grid > *:hover { border-color: rgba(24,223,97,.55) !important; background: #272936 !important; }
+.rv-feed-results-meta, .rv-verified-feed-footer { color: #858997 !important; border-color: #2a2c36 !important; }
+.app-footer { background: #181920 !important; border-top-color: #2a2c36 !important; color: #8c909d !important; }
+.dashboard-page .rv-partner-directory, .dashboard-page .provider-rail, .dashboard-page .weekly-progress-panel, .dashboard-page .rv-community-activity { display: none !important; }
+@media (max-width: 720px) { .revu-search-field { display: none; } .rv-topbar-inner { padding-inline: 14px !important; } .reward-os-command-hero { padding: 24px 20px !important; } }

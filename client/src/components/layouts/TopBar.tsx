@@ -8,6 +8,7 @@ import {
   House,
   LogOut,
   Menu,
+  Search,
   Settings,
   ShieldCheck,
   Trophy,
@@ -237,6 +238,11 @@ export function TopBar({
             <BrandMark compact />
           </Link>
         </div>
+
+        <label className="revu-search-field" aria-label="Search RewardsVerse">
+          <Search aria-hidden="true" />
+          <input type="search" placeholder="Search..." aria-label="Search" />
+        </label>
 
         <div ref={menuRef} className="rv-header-actions">
           <button

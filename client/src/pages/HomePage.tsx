@@ -113,12 +113,12 @@ export default function HomePage() {
       <div className="dashboard-main-column">
         <section className="reward-os-command-hero" aria-labelledby="reward-os-title">
           <div className="reward-os-command-copy">
-            <p className="reward-os-kicker"><span /> MEMBER CONTROL ROOM</p>
-            <h1 id="reward-os-title">Turn small actions into <em>steady rewards.</em></h1>
-            <p className="reward-os-command-description">Everything important is here: your available balance, the next best earning move and the activity that keeps your momentum visible.</p>
+            <p className="reward-os-kicker"><span /> REWARDVERSE EARN</p>
+            <h1 id="reward-os-title">{user ? <>Earn more. <em>Cash out faster.</em></> : <>Sign up &amp; get <em>paid today.</em></>}</h1>
+            <p className="reward-os-command-description">Complete offers, surveys and app tasks from trusted providers. Your rewards are tracked here and ready for payout.</p>
             <div className="reward-os-command-actions">
-              <Link to="/offerwalls" className="reward-os-primary-action focus-ring"><Zap className="h-4 w-4" /> Find an opportunity <ArrowRight className="h-4 w-4" /></Link>
-              <Link to="/history" className="reward-os-secondary-action focus-ring"><Activity className="h-4 w-4" /> Review activity</Link>
+              <Link to={startEarningPath} className="reward-os-primary-action focus-ring"><Zap className="h-4 w-4" /> Start earning <ArrowRight className="h-4 w-4" /></Link>
+              <Link to="/history" className="reward-os-secondary-action focus-ring"><Activity className="h-4 w-4" /> View activity</Link>
             </div>
           </div>
           <div className="reward-os-command-panels">
