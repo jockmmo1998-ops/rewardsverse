@@ -51,7 +51,7 @@ export default function SettingsPage() {
         <Surface className="unified-surface p-5 sm:p-7">
           <div className="flex items-center gap-3"><div className="unified-icon"><Check className="h-4 w-4" /></div><div><p className="rv-eyebrow">Preferences</p><h2 className="mt-1 font-display text-lg font-semibold">Appearance</h2></div></div>
           <div className="mt-6 space-y-3">
-            <PreferenceRow icon={<Moon className="h-4 w-4" />} title="Dark workspace" description="The current graphite theme is active across the member workspace."><span className="settings-active"><Check className="h-3.5 w-3.5" /> Active</span></PreferenceRow>
+            <PreferenceRow icon={<Moon className="h-4 w-4" />} title="Dark workspace" description="The Calm Momentum theme is active across the member workspace."><span className="settings-active"><Check className="h-3.5 w-3.5" /> Active</span></PreferenceRow>
             <PreferenceRow icon={<Smartphone className="h-4 w-4" />} title="Responsive layout" description="Navigation and content adapt to narrow screens." />
           </div>
         </Surface>

@@ -16,7 +16,7 @@ export default function HistoryPage() {
 
   const pendingQuery = trpc.history.getOfferHistory.useQuery(undefined, {
     enabled: Boolean(user?.id),
-    refetchInterval: 5000,
+    refetchInterval: 30000,
     refetchOnWindowFocus: false,
     retry: false,
   });

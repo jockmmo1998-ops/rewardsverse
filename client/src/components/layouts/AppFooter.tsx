@@ -3,15 +3,16 @@ import { Link } from 'react-router-dom';
 import { BrandMark } from '@/components/shared/RewardUI';
 
 const navigation = [
+  { label: 'Home', to: '/home' },
   { label: 'Earn rewards', to: '/offerwalls' },
-  { label: 'Leaderboard', to: '/leaderboard' },
   { label: 'Activity', to: '/history' },
-  { label: 'Referrals', to: '/referrals' },
-  { label: 'Withdraw', to: '/withdraw' },
+  { label: 'Wallet', to: '/wallet' },
 ];
 
 const account = [
   { label: 'Profile', to: '/profile' },
+  { label: 'Leaderboard', to: '/leaderboard' },
+  { label: 'Referrals', to: '/referrals' },
   { label: 'Settings', to: '/settings' },
   { label: 'Support', to: '/support' },
 ];
