@@ -3461,3 +3461,46 @@ body, .app-shell-background {
   .rv-profile-button { padding-inline: 5px !important; }
   .dashboard-page.dashboard-layout-grid { padding-inline: 14px !important; }
 }
+
+/* Final shell geometry: explicit rail + content columns, no flex shrink ambiguity. */
+@media (min-width: 1121px) {
+  .workspace-app-shell {
+    display: grid !important;
+    grid-template-columns: 258px minmax(0, 1fr) !important;
+    align-items: start !important;
+    min-height: 100dvh !important;
+  }
+  .workspace-app-shell > .workspace-sidebar {
+    grid-column: 1;
+    grid-row: 1;
+    position: sticky !important;
+    top: 0 !important;
+    width: 258px !important;
+    height: 100dvh !important;
+    inset: auto !important;
+  }
+  .workspace-app-shell > .workspace-app-content {
+    grid-column: 2;
+    grid-row: 1;
+    width: 100% !important;
+    min-width: 0 !important;
+    margin-left: 0 !important;
+  }
+}
+@media (max-width: 1120px) {
+  .workspace-app-shell { display: block !important; min-height: 100dvh !important; }
+  .workspace-app-shell > .workspace-app-content { width: 100% !important; margin-left: 0 !important; }
+}
+.dashboard-page.dashboard-layout-grid {
+  width: 100% !important;
+  max-width: 1480px !important;
+  margin-inline: auto !important;
+  padding-inline: clamp(22px, 3.5vw, 56px) !important;
+}
+.reward-os-command-hero {
+  grid-template-columns: minmax(0, 1.15fr) minmax(280px, .85fr) !important;
+}
+@media (max-width: 720px) {
+  .dashboard-page.dashboard-layout-grid { padding-inline: 16px !important; }
+  .reward-os-command-hero { grid-template-columns: minmax(0, 1fr) !important; }
+}
