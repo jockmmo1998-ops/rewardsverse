@@ -3,7 +3,6 @@ import { useLocation } from 'react-router-dom';
 import { useAuth } from '@/contexts/AuthContext';
 import { trpc } from '@/lib/trpc';
 import { TopBar } from './TopBar';
-import { LiveActivityBar } from './LiveActivityBar';
 import { AppFooter } from './AppFooter';
 import { WithdrawalStatusToast } from './WithdrawalStatusToast';
 
@@ -14,7 +13,6 @@ export function AppLayout({ children }: { children?: ReactNode }) {
   const utils = trpc.useUtils();
   const isOfferLanding = location.pathname === '/home' || location.pathname === '/dashboard';
   const isSignedIn = Boolean(user);
-  const showLiveTicker = isSignedIn || isOfferLanding;
   const closeMobileNav = useCallback(() => setMobileNavOpen(false), []);
   const toggleMobileNav = useCallback(() => setMobileNavOpen((open) => !open), []);
 
@@ -53,7 +51,6 @@ export function AppLayout({ children }: { children?: ReactNode }) {
           onMenuClose={closeMobileNav}
           sidebarOpen={mobileNavOpen}
         />
-        {showLiveTicker && <LiveActivityBar />}
         <WithdrawalStatusToast />
         <main id="main-content" tabIndex={-1} className="rv-main-content">
           <div key={location.pathname} className="route-stage min-h-full">

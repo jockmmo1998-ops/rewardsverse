@@ -1,19 +1,17 @@
 import {
   Activity,
-  ArrowDownToLine,
   Bell,
   Check,
   ChevronDown,
   ExternalLink,
   Gift,
-  LayoutDashboard,
+  House,
   LogOut,
   Menu,
   Settings,
   ShieldCheck,
   Trophy,
   UserRound,
-  Users,
   WalletCards,
   X,
   Zap,
@@ -31,12 +29,10 @@ import { BrandMark } from '@/components/shared/RewardUI';
 import { UserAvatar } from '@/components/AvatarSystem';
 
 const primaryNavigation = [
-  { label: 'Dashboard', to: '/dashboard', icon: LayoutDashboard },
-  { label: 'Offers', to: '/offerwalls', icon: Zap },
-  { label: 'Leaderboard', to: '/leaderboard', icon: Trophy },
+  { label: 'Home', to: '/home', icon: House },
+  { label: 'Earn', to: '/offerwalls', icon: Zap },
   { label: 'Activity', to: '/history', icon: Activity },
-  { label: 'Referrals', to: '/referrals', icon: Users },
-  { label: 'Withdraw', to: '/withdraw', icon: ArrowDownToLine },
+  { label: 'Wallet', to: '/wallet', icon: WalletCards },
 ];
 
 function notificationTime(value: unknown) {
@@ -258,7 +254,7 @@ export function TopBar({
             {unreadCount > 0 && <span className="notification-count" aria-label={`${unreadCount} unread notifications`}>{unreadCount > 9 ? '9+' : unreadCount}</span>}
           </button>
 
-          {user && <Link to="/withdraw" className="rv-balance-pill focus-ring" aria-label="View balance and withdraw">
+          {user && <Link to="/wallet" className="rv-balance-pill focus-ring" aria-label="View balance and wallet">
             <span>{profile ? money(profile.balance) : '—'}</span>
             <WalletCards aria-hidden="true" />
           </Link>}
