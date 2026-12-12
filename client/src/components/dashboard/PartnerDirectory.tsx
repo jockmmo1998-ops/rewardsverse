@@ -13,13 +13,14 @@ interface PartnerDirectoryProps {
   title?: string;
   description?: string;
   ariaLabel?: string;
+  variant?: 'offerwalls' | 'surveys';
 }
 
-export function PartnerDirectory({ statuses, onSelect, sectionRef, walls = OFFER_WALLS, eyebrow = 'REWARD NETWORK', title = 'One network. More ways to explore.', description = 'Every provider in the Offerwall catalog, gathered in one place.', ariaLabel = 'All offerwall partners' }: PartnerDirectoryProps) {
+export function PartnerDirectory({ statuses, onSelect, sectionRef, walls = OFFER_WALLS, eyebrow = 'REWARD NETWORK', title = 'One network. More ways to explore.', description = 'Every provider in the Offerwall catalog, gathered in one place.', ariaLabel = 'All offerwall partners', variant }: PartnerDirectoryProps) {
   const partners = walls;
 
   return (
-    <section ref={sectionRef} className="rv-partner-directory rv-dashboard-lazy-zone unified-page" aria-label={ariaLabel}>
+    <section ref={sectionRef} className={`rv-partner-directory rv-dashboard-lazy-zone unified-page ${variant ? `revu-directory-${variant}` : ''}`} aria-label={ariaLabel}>
       <header className="rv-partner-heading">
         <div>
           <p className="rv-eyebrow"><span className="section-dot" /> {eyebrow}</p>

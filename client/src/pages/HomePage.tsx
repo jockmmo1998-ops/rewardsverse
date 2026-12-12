@@ -228,6 +228,11 @@ export default function HomePage() {
         sectionRef={partnerSectionRef}
         walls={rewardNetworkWalls}
         statuses={wallStatusQuery.data}
+        variant="offerwalls"
+        eyebrow="OFFERWALLS"
+        title="Offerwalls"
+        description="Choose a provider, complete offers and get rewarded instantly."
+        ariaLabel="Offerwalls"
         onSelect={(wallId, trigger) => {
           const status = wallStatusQuery.data?.find((item) => item.provider === wallId);
           if (!user) {
@@ -247,9 +252,10 @@ export default function HomePage() {
       <PartnerDirectory
         walls={SURVEY_WALLS}
         statuses={wallStatusQuery.data}
+        variant="surveys"
         eyebrow="SURVEY NETWORK"
-        title="Surveys. Your voice, rewarded."
-        description="Choose a survey partner and turn your opinions into verified rewards."
+        title="Surveys"
+        description="Share your opinion and turn your time into rewards."
         ariaLabel="Survey providers"
         onSelect={(wallId, trigger) => {
           const status = wallStatusQuery.data?.find((item) => item.provider === wallId);
@@ -267,6 +273,10 @@ export default function HomePage() {
           setActiveWall(wallId);
         }}
       />
+      <section className="revu-watch-section" aria-label="Watch Videos">
+        <p className="rv-eyebrow"><span className="section-dot" /> WATCH VIDEOS</p>
+        <h2>Watch Videos</h2>
+      </section>
       </div>
 
     </div>

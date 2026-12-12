@@ -3584,3 +3584,65 @@ body, .app-shell-background { background-image: none !important; }
 .app-footer { background: #181920 !important; border-top-color: #2a2c36 !important; color: #8c909d !important; }
 .dashboard-page .rv-partner-directory, .dashboard-page .provider-rail, .dashboard-page .weekly-progress-panel, .dashboard-page .rv-community-activity { display: none !important; }
 @media (max-width: 720px) { .revu-search-field { display: none; } .rv-topbar-inner { padding-inline: 14px !important; } .reward-os-command-hero { padding: 24px 20px !important; } }
+
+/* Marketplace ordering: provider directories are the product, the old live-feed grid is not. */
+.dashboard-page > .dashboard-main-column > .offer-marketplace { display: none !important; }
+.dashboard-page .revu-directory-offerwalls,
+.dashboard-page .revu-directory-surveys {
+  display: block !important;
+  margin: 0 !important;
+  border: 0 !important;
+  border-radius: 0 !important;
+  background: transparent !important;
+  padding: 0 !important;
+  box-shadow: none !important;
+}
+.dashboard-page .revu-directory-surveys { margin-top: 2px !important; }
+.revu-directory-offerwalls .rv-partner-heading,
+.revu-directory-surveys .rv-partner-heading { margin-bottom: 14px !important; }
+.revu-directory-offerwalls .rv-partner-heading h2,
+.revu-directory-surveys .rv-partner-heading h2,
+.revu-watch-section h2 { color: #f7f7f8 !important; font-size: 20px !important; }
+.revu-directory-offerwalls .rv-partner-heading p,
+.revu-directory-surveys .rv-partner-heading p { color: #858997 !important; }
+.revu-directory-offerwalls .rv-partner-grid,
+.revu-directory-surveys .rv-partner-grid {
+  display: flex !important;
+  gap: 14px !important;
+  overflow-x: auto !important;
+  padding: 2px 0 12px !important;
+  scrollbar-color: #3b3e4b #191a22;
+}
+.revu-directory-offerwalls .rv-partner-grid > button,
+.revu-directory-surveys .rv-partner-grid > button {
+  flex: 0 0 150px !important;
+  width: 150px !important;
+}
+.revu-directory-offerwalls .rv-provider-card-flat,
+.revu-directory-surveys .rv-provider-card-flat {
+  min-height: 190px !important;
+  border-color: #343744 !important;
+  border-radius: 12px !important;
+  background: #20222d !important;
+  color: #f7f7f8 !important;
+  transition: transform .18s ease, border-color .18s ease, background .18s ease;
+}
+.revu-directory-offerwalls .rv-provider-card-flat:hover,
+.revu-directory-surveys .rv-provider-card-flat:hover { transform: translateY(-2px); border-color: #18df61 !important; background: #282a36 !important; }
+.revu-directory-offerwalls .provider-card-title,
+.revu-directory-surveys .provider-card-title { color: #f7f7f8 !important; }
+.revu-directory-offerwalls .provider-card-stars,
+.revu-directory-surveys .provider-card-stars { color: #ffd343 !important; }
+.revu-directory-offerwalls .provider-card-description,
+.revu-directory-surveys .provider-card-description { color: #8d919e !important; }
+.revu-directory-offerwalls .rv-partner-footer,
+.revu-directory-surveys .rv-partner-footer { display: none !important; }
+.revu-watch-section { margin-top: 8px; border-top: 1px solid #2a2c36; padding: 26px 0 46px; }
+.revu-watch-section .rv-eyebrow { margin-bottom: 8px; color: #ff6276 !important; }
+.revu-watch-section .section-dot { background: #ff6276 !important; }
+@media (max-width: 720px) {
+  .revu-directory-offerwalls .rv-partner-grid,
+  .revu-directory-surveys .rv-partner-grid { gap: 10px !important; }
+  .revu-directory-offerwalls .rv-partner-grid > button,
+  .revu-directory-surveys .rv-partner-grid > button { flex-basis: 142px !important; width: 142px !important; }
+}
