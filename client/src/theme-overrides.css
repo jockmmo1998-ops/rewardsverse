@@ -3814,3 +3814,115 @@ body, .app-shell-background { background-image: none !important; }
 .app-shell-content > .live-activity-bar.rv-live-ticker .live-activity-offer-name { color: #647184 !important; }
 .app-shell-content > .live-activity-bar.rv-live-ticker .live-activity-amount { color: #16813b !important; }
 @media (max-width: 720px) { .app-shell-content > .live-activity-bar.rv-live-ticker { padding-inline: 12px !important; } }
+
+
+/* Final cohesive dark marketplace system: one palette for the whole workspace. */
+.dark, html.dark {
+  color-scheme: dark !important;
+  --background: #0e1117 !important;
+  --foreground: #f4f6f8 !important;
+  --card: #191e27 !important;
+  --card-foreground: #f4f6f8 !important;
+  --popover: #1c222d !important;
+  --popover-foreground: #f4f6f8 !important;
+  --secondary: #202733 !important;
+  --secondary-foreground: #f4f6f8 !important;
+  --muted: #171c24 !important;
+  --muted-foreground: #a7afbd !important;
+  --accent: #173923 !important;
+  --accent-foreground: #70f09a !important;
+  --border: #2b333f !important;
+  --input: #191e27 !important;
+  --ring: #22dc69 !important;
+}
+html, body, #root, .app-shell, .app-shell-background, .app-shell-content,
+.workspace-app-shell, .workspace-app-content, .workspace-main-content,
+.rv-main-content, .dashboard-page, .dashboard-main-column {
+  background: #0e1117 !important;
+  color: #f4f6f8 !important;
+}
+body, .app-shell-background { background-image: none !important; }
+.workspace-app-shell { isolation: isolate; }
+.workspace-sidebar { background: #151922 !important; border-right: 1px solid #252c37 !important; box-shadow: 8px 0 28px rgba(0,0,0,.2) !important; }
+.workspace-sidebar-head, .workspace-sidebar-foot { border-color: #252c37 !important; }
+.workspace-brand > div > span, .workspace-balance-card strong { color: #f4f6f8 !important; }
+.workspace-balance-card { border-color: rgba(34,220,105,.25) !important; background: #19271f !important; }
+.workspace-balance-label, .workspace-nav-heading, .workspace-build-label { color: #8d98a8 !important; }
+.workspace-balance-link, .workspace-nav-meta { color: #70f09a !important; }
+.workspace-nav-item { color: #a7afbd !important; }
+.workspace-nav-item:hover { border-color: #303947 !important; background: #202631 !important; color: #f4f6f8 !important; }
+.workspace-nav-item.is-active { border-color: rgba(34,220,105,.25) !important; background: #173923 !important; color: #70f09a !important; }
+.workspace-nav-item.is-active::before { background: #22dc69 !important; }
+.workspace-nav-icon { background: #202631 !important; color: #a7afbd !important; }
+.workspace-nav-item.is-active .workspace-nav-icon { background: #24633b !important; color: #b9ffcf !important; }
+.workspace-logout { color: #a7afbd !important; }
+.workspace-logout:hover { background: #382328 !important; color: #ff9aa4 !important; }
+.rv-site-header { background: #12161d !important; border-bottom: 1px solid #252c37 !important; box-shadow: none !important; }
+.rv-topbar-inner { color: #f4f6f8 !important; }
+.revu-search-field { border-color: #303947 !important; background: #1a2029 !important; color: #8d98a8 !important; }
+.revu-search-field input { color: #f4f6f8 !important; }
+.revu-search-field input::placeholder { color: #788496 !important; }
+.rv-icon-button, .rv-profile-button { color: #bdc5d1 !important; }
+.rv-icon-button:hover, .rv-profile-button:hover, .rv-profile-button.is-open { border-color: #3a4554 !important; background: #242b36 !important; color: #ffffff !important; }
+.rv-balance-pill { border-color: rgba(34,220,105,.35) !important; background: #173923 !important; color: #70f09a !important; }
+.rv-dropdown { border-color: #303947 !important; background: #1b222c !important; color: #f4f6f8 !important; box-shadow: 0 18px 42px rgba(0,0,0,.42) !important; }
+.dashboard-page.dashboard-layout-grid { padding-top: 26px !important; }
+.reward-os-command-hero { border: 0 !important; background: linear-gradient(105deg, #20d865 0%, #16bd55 100%) !important; box-shadow: none !important; }
+.reward-os-command-copy h1, .reward-os-command-copy h1 em { color: #06120a !important; }
+.reward-os-kicker { color: #073d1c !important; }
+.reward-os-kicker span { background: #073d1c !important; box-shadow: 0 0 0 5px rgba(7,61,28,.18) !important; }
+.reward-os-command-description { color: #124c28 !important; }
+.reward-os-primary-action { background: #07130b !important; color: #ffffff !important; }
+.reward-os-primary-action:hover { background: #1d2a20 !important; }
+.reward-os-secondary-action { border-color: rgba(7,19,11,.4) !important; color: #07130b !important; }
+.rv-verified-feed-heading h2, .rv-offer-shelf-heading h2,
+.revu-directory-offerwalls .rv-partner-heading h2,
+.revu-directory-surveys .rv-partner-heading h2,
+.revu-watch-section h2 { color: #f4f6f8 !important; }
+.rv-verified-feed-heading p, .revu-directory-offerwalls .rv-partner-heading p,
+.revu-directory-surveys .rv-partner-heading p { color: #a7afbd !important; }
+.rv-eyebrow { color: #70f09a !important; }
+.section-dot { background: #22dc69 !important; }
+.offer-search, .hud-search, .filter-pill { border-color: #303947 !important; background: #191e27 !important; color: #f4f6f8 !important; }
+.offer-search::placeholder, .hud-search::placeholder { color: #788496 !important; }
+.filter-pill-active { border-color: rgba(34,220,105,.5) !important; background: #173923 !important; color: #70f09a !important; }
+.revu-directory-offerwalls .rv-partner-grid,
+.revu-directory-surveys .rv-partner-grid { scrollbar-color: #4a5565 #171c24 !important; }
+.revu-directory-offerwalls .rv-provider-card-flat,
+.revu-directory-surveys .rv-provider-card-flat {
+  border: 1px solid #303947 !important;
+  border-radius: 12px !important;
+  background: #191e27 !important;
+  color: #f4f6f8 !important;
+  box-shadow: 0 7px 18px rgba(0,0,0,.18) !important;
+}
+.revu-directory-offerwalls .rv-provider-card-flat:hover,
+.revu-directory-surveys .rv-provider-card-flat:hover { border-color: #22dc69 !important; background: #202833 !important; box-shadow: 0 10px 24px rgba(0,0,0,.3) !important; }
+.revu-directory-offerwalls .provider-card-title,
+.revu-directory-surveys .provider-card-title { color: #f4f6f8 !important; font-weight: 750 !important; }
+.revu-directory-offerwalls .provider-card-description,
+.revu-directory-surveys .provider-card-description { color: #a7afbd !important; }
+.revu-directory-offerwalls .provider-card-stars,
+.revu-directory-surveys .provider-card-stars { color: #ffd45a !important; }
+.revu-directory-offerwalls .provider-badge,
+.revu-directory-surveys .provider-badge { border-color: color-mix(in srgb, var(--provider-badge, #22dc69) 62%, #ffffff) !important; background: color-mix(in srgb, var(--provider-badge, #22dc69) 26%, #172019) !important; color: #d3f7dc !important; }
+.revu-watch-section { border-top-color: #252c37 !important; }
+.app-footer { background: #12161d !important; border-top-color: #252c37 !important; color: #8d98a8 !important; }
+
+/* Cohesive ticker palette and icon/text contrast. */
+.app-shell-content > .live-activity-bar.rv-live-ticker { padding: 10px 22px 0 !important; background: #0e1117 !important; }
+.app-shell-content > .live-activity-bar.rv-live-ticker .rv-live-ticker-inner { border-color: #303947 !important; background: #191e27 !important; box-shadow: none !important; }
+.app-shell-content > .live-activity-bar.rv-live-ticker .rv-live-ticker-label { border-right-color: #303947 !important; background: #202631 !important; color: #b4bdc9 !important; }
+.app-shell-content > .live-activity-bar.rv-live-ticker .live-activity-button { border-right-color: #303947 !important; }
+.app-shell-content > .live-activity-bar.rv-live-ticker .live-activity-button:hover,
+.app-shell-content > .live-activity-bar.rv-live-ticker .live-activity-button:focus-visible { background: #242c37 !important; }
+.app-shell-content > .live-activity-bar.rv-live-ticker .live-activity-user { color: #f0f3f6 !important; }
+.app-shell-content > .live-activity-bar.rv-live-ticker .live-activity-summary { color: #b4bdc9 !important; }
+.app-shell-content > .live-activity-bar.rv-live-ticker .live-activity-offer-name { color: #a7afbd !important; }
+.app-shell-content > .live-activity-bar.rv-live-ticker .live-activity-amount { color: #70f09a !important; }
+.app-shell-content > .live-activity-bar.rv-live-ticker .live-activity-user-avatar { border-color: #3a4554 !important; }
+.live-activity-detail-portal { border-color: #303947 !important; background: #1b222c !important; color: #f4f6f8 !important; }
+.live-detail-stat, .live-detail-card { border-color: #303947 !important; background: #202631 !important; }
+.live-detail-stat span, .live-detail-card p { color: #a7afbd !important; }
+.live-detail-stat strong, .live-detail-card strong { color: #f4f6f8 !important; }
+@media (max-width: 720px) { .app-shell-content > .live-activity-bar.rv-live-ticker { padding-inline: 12px !important; } }
