@@ -3646,3 +3646,84 @@ body, .app-shell-background { background-image: none !important; }
   .revu-directory-offerwalls .rv-partner-grid > button,
   .revu-directory-surveys .rv-partner-grid > button { flex-basis: 142px !important; width: 142px !important; }
 }
+
+
+/* RevU-style live activity ticker: public, sanitized activity under the topbar. */
+.app-shell-content > .live-activity-bar.rv-live-ticker {
+  display: block !important;
+  width: 100% !important;
+  margin: 0 !important;
+  padding: 10px 22px 0 !important;
+  background: #181920 !important;
+  border: 0 !important;
+}
+.app-shell-content > .live-activity-bar.rv-live-ticker .rv-live-ticker-inner {
+  display: grid !important;
+  grid-template-columns: 138px minmax(0, 1fr) !important;
+  align-items: stretch !important;
+  min-height: 54px !important;
+  overflow: hidden !important;
+  border: 1px solid #30323e !important;
+  border-radius: 10px !important;
+  background: #20222d !important;
+  box-shadow: none !important;
+}
+.app-shell-content > .live-activity-bar.rv-live-ticker .rv-live-ticker-label {
+  display: flex !important;
+  align-items: center !important;
+  gap: 8px !important;
+  min-height: 52px !important;
+  padding: 0 14px !important;
+  border-right: 1px solid #30323e !important;
+  background: #252733 !important;
+  color: #a2a5b1 !important;
+  font-size: 10px !important;
+  font-weight: 800 !important;
+  letter-spacing: .12em !important;
+  text-transform: uppercase !important;
+  white-space: nowrap !important;
+}
+.app-shell-content > .live-activity-bar.rv-live-ticker .live-activity-status-dot {
+  width: 7px !important;
+  height: 7px !important;
+  flex: 0 0 7px !important;
+  background: #18df61 !important;
+  box-shadow: 0 0 0 4px rgba(24,223,97,.12) !important;
+}
+.app-shell-content > .live-activity-bar.rv-live-ticker .rv-live-ticker-feed,
+.app-shell-content > .live-activity-bar.rv-live-ticker .live-activity-track,
+.app-shell-content > .live-activity-bar.rv-live-ticker .live-activity-items,
+.app-shell-content > .live-activity-bar.rv-live-ticker .live-activity-group {
+  min-width: 0 !important;
+  min-height: 52px !important;
+  height: 52px !important;
+}
+.app-shell-content > .live-activity-bar.rv-live-ticker .live-activity-button {
+  min-width: 208px !important;
+  height: 42px !important;
+  margin: 5px 0 !important;
+  padding: 0 13px !important;
+  border-right: 1px solid #30323e !important;
+  border-radius: 0 !important;
+  background: transparent !important;
+}
+.app-shell-content > .live-activity-bar.rv-live-ticker .live-activity-button:hover,
+.app-shell-content > .live-activity-bar.rv-live-ticker .live-activity-button:focus-visible {
+  background: #292b38 !important;
+}
+.app-shell-content > .live-activity-bar.rv-live-ticker .live-activity-user,
+.app-shell-content > .live-activity-bar.rv-live-ticker .live-activity-summary {
+  color: #d5d7dd !important;
+}
+.app-shell-content > .live-activity-bar.rv-live-ticker .live-activity-offer-name { color: #858997 !important; }
+.app-shell-content > .live-activity-bar.rv-live-ticker .live-activity-amount { color: #66f394 !important; }
+@media (max-width: 720px) {
+  .app-shell-content > .live-activity-bar.rv-live-ticker { padding: 8px 12px 0 !important; }
+  .app-shell-content > .live-activity-bar.rv-live-ticker .rv-live-ticker-inner { grid-template-columns: 108px minmax(0, 1fr) !important; min-height: 46px !important; }
+  .app-shell-content > .live-activity-bar.rv-live-ticker .rv-live-ticker-label { min-height: 44px !important; padding: 0 9px !important; font-size: 9px !important; }
+  .app-shell-content > .live-activity-bar.rv-live-ticker .rv-live-ticker-feed,
+  .app-shell-content > .live-activity-bar.rv-live-ticker .live-activity-track,
+  .app-shell-content > .live-activity-bar.rv-live-ticker .live-activity-items,
+  .app-shell-content > .live-activity-bar.rv-live-ticker .live-activity-group { min-height: 44px !important; height: 44px !important; }
+  .app-shell-content > .live-activity-bar.rv-live-ticker .live-activity-button { min-width: 180px !important; height: 36px !important; margin: 4px 0 !important; }
+}

@@ -6,6 +6,7 @@ import { TopBar } from './TopBar';
 import { AppSidebar } from './AppSidebar';
 import { AppFooter } from './AppFooter';
 import { WithdrawalStatusToast } from './WithdrawalStatusToast';
+import { LiveActivityBar } from './LiveActivityBar';
 
 export function AppLayout({ children }: { children?: ReactNode }) {
   const [mobileNavOpen, setMobileNavOpen] = useState(false);
@@ -53,6 +54,7 @@ export function AppLayout({ children }: { children?: ReactNode }) {
           onMenuClose={closeMobileNav}
           sidebarOpen={mobileNavOpen}
         />
+        <LiveActivityBar />
         <WithdrawalStatusToast />
         <main id="main-content" tabIndex={-1} className="rv-main-content workspace-main-content">
           <div key={location.pathname} className="route-stage min-h-full">
