@@ -3407,3 +3407,57 @@ body, .app-shell-background {
 .dashboard-page .rv-partner-directory, .dashboard-page .provider-rail, .dashboard-page .weekly-progress-panel, .dashboard-page .rv-community-activity { display: none !important; }
 .app-footer { background: #ffffff !important; border-top-color: #e3e8ef !important; color: #657287 !important; }
 @media (max-width: 1120px) { .workspace-sidebar { box-shadow: 20px 0 45px rgba(35, 50, 75, .14) !important; } .workspace-sidebar-backdrop { background: rgba(23, 32, 51, .22) !important; } }
+
+/* Light contract: the app may keep html.dark for behavior, but every visual token is light. */
+.dark, html.dark {
+  --background: #f6f8fb !important;
+  --foreground: #172033 !important;
+  --card: #ffffff !important;
+  --card-foreground: #172033 !important;
+  --popover: #ffffff !important;
+  --popover-foreground: #172033 !important;
+  --primary: #159a62 !important;
+  --primary-foreground: #ffffff !important;
+  --secondary: #eef2f6 !important;
+  --secondary-foreground: #172033 !important;
+  --muted: #f1f4f7 !important;
+  --muted-foreground: #657287 !important;
+  --accent: #eafaf3 !important;
+  --accent-foreground: #087f50 !important;
+  --border: #dfe6ee !important;
+  --input: #ffffff !important;
+  --ring: #159a62 !important;
+}
+.dark .app-shell-background, html.dark .app-shell-background { background: #f6f8fb !important; }
+.dark .rv-main-content, html.dark .rv-main-content { color: #172033 !important; }
+.dark .text-muted-foreground, html.dark .text-muted-foreground { color: #657287 !important; }
+.dark .text-foreground, html.dark .text-foreground { color: #172033 !important; }
+.dark .border-border, html.dark .border-border { border-color: #dfe6ee !important; }
+.dark .bg-card, html.dark .bg-card { background-color: #ffffff !important; }
+.dark .bg-muted, html.dark .bg-muted { background-color: #f1f4f7 !important; }
+
+/* Geometry contract: no child may force a wider grid or overlap the next section. */
+.app-shell > .workspace-sidebar { top: 0 !important; bottom: 0 !important; height: 100dvh !important; }
+.workspace-app-content { position: relative !important; display: flex !important; min-width: 0 !important; width: auto !important; flex-direction: column !important; overflow-x: clip !important; }
+.workspace-main-content { min-width: 0 !important; width: 100% !important; flex: 1 0 auto !important; overflow-x: clip !important; }
+.dashboard-page.dashboard-layout-grid, .dashboard-main-column, .dashboard-main-column > * { min-width: 0 !important; width: 100% !important; }
+.dashboard-page.dashboard-layout-grid { box-sizing: border-box !important; overflow-x: clip !important; }
+.reward-os-command-hero, .reward-os-command-panels, .reward-os-command-copy, .dashboard-metrics-grid, .offer-marketplace { min-width: 0 !important; }
+.workspace-nav-group { display: block !important; min-width: 0 !important; }
+.workspace-nav-item { box-sizing: border-box !important; width: 100% !important; overflow: hidden !important; }
+.workspace-nav-label { overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.rv-topbar-inner, .rv-header-actions { min-width: 0 !important; }
+.rv-header-actions { display: flex !important; align-items: center; flex-wrap: nowrap; }
+.rv-profile-button { min-width: 0 !important; max-width: 240px; }
+.rv-profile-name { overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+
+@media (max-width: 900px) {
+  .reward-os-command-hero { grid-template-columns: minmax(0, 1fr) !important; }
+  .reward-os-command-panels { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+}
+@media (max-width: 640px) {
+  .reward-os-command-panels { grid-template-columns: minmax(0, 1fr); }
+  .rv-profile-name, .rv-balance-pill span { display: none !important; }
+  .rv-profile-button { padding-inline: 5px !important; }
+  .dashboard-page.dashboard-layout-grid { padding-inline: 14px !important; }
+}
