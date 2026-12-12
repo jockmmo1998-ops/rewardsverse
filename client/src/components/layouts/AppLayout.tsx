@@ -3,6 +3,7 @@ import { useLocation } from 'react-router-dom';
 import { useAuth } from '@/contexts/AuthContext';
 import { trpc } from '@/lib/trpc';
 import { TopBar } from './TopBar';
+import { AppSidebar } from './AppSidebar';
 import { AppFooter } from './AppFooter';
 import { WithdrawalStatusToast } from './WithdrawalStatusToast';
 
@@ -42,9 +43,10 @@ export function AppLayout({ children }: { children?: ReactNode }) {
   }, [closeMobileNav, mobileNavOpen]);
 
   return (
-    <div className={`app-shell ${isOfferLanding ? 'app-shell-dashboard' : ''}`}>
+    <div className={`app-shell workspace-app-shell ${isOfferLanding ? 'app-shell-dashboard' : ''}`}>
       <div className="app-shell-background" aria-hidden="true" />
-      <div className="app-shell-content">
+      <AppSidebar open={mobileNavOpen} onClose={closeMobileNav} />
+      <div className="app-shell-content workspace-app-content">
         <a className="rv-skip-link" href="#main-content">Skip to content</a>
         <TopBar
           onMenuClick={toggleMobileNav}
@@ -52,7 +54,7 @@ export function AppLayout({ children }: { children?: ReactNode }) {
           sidebarOpen={mobileNavOpen}
         />
         <WithdrawalStatusToast />
-        <main id="main-content" tabIndex={-1} className="rv-main-content">
+        <main id="main-content" tabIndex={-1} className="rv-main-content workspace-main-content">
           <div key={location.pathname} className="route-stage min-h-full">
             {children}
           </div>

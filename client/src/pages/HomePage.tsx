@@ -111,6 +111,31 @@ export default function HomePage() {
   return (
     <div className="dashboard-page dashboard-layout-grid mx-auto w-full max-w-[1500px] px-4 py-6 sm:px-6 lg:px-8 lg:py-8">
       <div className="dashboard-main-column">
+        <section className="reward-os-command-hero" aria-labelledby="reward-os-title">
+          <div className="reward-os-command-copy">
+            <p className="reward-os-kicker"><span /> MEMBER CONTROL ROOM</p>
+            <h1 id="reward-os-title">Turn small actions into <em>steady rewards.</em></h1>
+            <p className="reward-os-command-description">Everything important is here: your available balance, the next best earning move and the activity that keeps your momentum visible.</p>
+            <div className="reward-os-command-actions">
+              <Link to="/offerwalls" className="reward-os-primary-action focus-ring"><Zap className="h-4 w-4" /> Find an opportunity <ArrowRight className="h-4 w-4" /></Link>
+              <Link to="/history" className="reward-os-secondary-action focus-ring"><Activity className="h-4 w-4" /> Review activity</Link>
+            </div>
+          </div>
+          <div className="reward-os-command-panels">
+            <div className="reward-os-balance-panel">
+              <span>Available balance</span>
+              <strong>{money(profile?.balance)}</strong>
+              <small>Ready when you are</small>
+              <Link to="/withdraw" className="focus-ring">Withdraw funds <ArrowRight className="h-3.5 w-3.5" /></Link>
+            </div>
+            <div className="reward-os-next-panel">
+              <span className="reward-os-next-label">NEXT BEST MOVE</span>
+              <strong>Open the live offer feed</strong>
+              <p>{todayEarningsLabel === '—' ? 'Browse verified tasks and choose one that fits your time.' : `${todayEarningsLabel} earned today. Keep the momentum moving.`}</p>
+              <Link to="/offerwalls" className="focus-ring">Browse opportunities <ArrowRight className="h-3.5 w-3.5" /></Link>
+            </div>
+          </div>
+        </section>
         <section className="welcome-panel dashboard-hero">
           <div className="dashboard-hero-copy">
             <div className="dashboard-hero-kicker"><span className="hud-status-dot" />{user && <UserAvatar userId={profile?.id ?? user?.id} avatarId={profile?.avatarId ?? user?.avatarId} alt={`${displayName} avatar`} className="h-6 w-6 rounded-full border border-primary/40 object-cover" />}<span>{user ? `REWARDSVERSE · WELCOME, ${displayName}` : 'REWARDSVERSE · WELCOME'}</span><span className="hero-public-tag">{user ? 'MEMBER SPACE' : 'PUBLIC PREVIEW'}</span></div>

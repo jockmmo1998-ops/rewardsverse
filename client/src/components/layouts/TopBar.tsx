@@ -227,8 +227,8 @@ export function TopBar({
             ref={mobileMenuButtonRef}
             onClick={onMenuClick}
             className="rv-mobile-menu-button focus-ring"
-            aria-label={sidebarOpen ? 'Close primary navigation' : 'Open primary navigation'}
-            aria-controls="primary-navigation"
+            aria-label={sidebarOpen ? 'Close workspace navigation' : 'Open workspace navigation'}
+            aria-controls="workspace-sidebar"
             aria-expanded={sidebarOpen}
           >
             {sidebarOpen ? <X aria-hidden="true" /> : <Menu aria-hidden="true" />}
@@ -237,10 +237,6 @@ export function TopBar({
             <BrandMark compact />
           </Link>
         </div>
-
-        <nav className="rv-primary-nav" aria-label="Primary navigation">
-          {renderNavigation()}
-        </nav>
 
         <div ref={menuRef} className="rv-header-actions">
           <button
@@ -302,20 +298,6 @@ export function TopBar({
         </div>
       </div>
 
-      {sidebarOpen && <>
-        <button type="button" className="rv-mobile-nav-backdrop" aria-label="Close navigation" onClick={onMenuClose} />
-        <nav ref={mobileNavRef} id="primary-navigation" role="dialog" aria-modal="true" tabIndex={-1} className="rv-mobile-nav" aria-label="Primary navigation">
-          <div className="rv-mobile-nav-links">{renderNavigation(true)}</div>
-          {user ? <div className="rv-mobile-account-links">
-            <p className="rv-mobile-nav-label">Account</p>
-            <Link to="/profile" onClick={onMenuClose} className="rv-mobile-nav-link"><UserRound aria-hidden="true" /><span>Profile</span></Link>
-            <Link to="/settings" onClick={onMenuClose} className="rv-mobile-nav-link"><Settings aria-hidden="true" /><span>Settings</span></Link>
-            <Link to="/support" onClick={onMenuClose} className="rv-mobile-nav-link"><Gift aria-hidden="true" /><span>Support</span></Link>
-            {isAdmin && <Link to="/admin" onClick={onMenuClose} className="rv-mobile-nav-link"><ShieldCheck aria-hidden="true" /><span>Admin console</span></Link>}
-            <button type="button" onClick={() => void handleLogout()} className="rv-mobile-nav-link rv-mobile-logout"><LogOut aria-hidden="true" /><span>Logout</span></button>
-          </div> : <div className="rv-mobile-auth-actions"><Link to="/login" onClick={onMenuClose} className="rv-login-link">Log in</Link><Link to="/register" onClick={onMenuClose} className="rv-signup-button">Sign up</Link></div>}
-        </nav>
-      </>}
     </header>
   );
 }
