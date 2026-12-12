@@ -3926,3 +3926,34 @@ body, .app-shell-background { background-image: none !important; }
 .live-detail-stat span, .live-detail-card p { color: #a7afbd !important; }
 .live-detail-stat strong, .live-detail-card strong { color: #f4f6f8 !important; }
 @media (max-width: 720px) { .app-shell-content > .live-activity-bar.rv-live-ticker { padding-inline: 12px !important; } }
+
+
+/* Live-site correction: provider surfaces stay uniform; brand color belongs only to logos and status accents. */
+.workspace-sidebar { color: #f4f6f8 !important; }
+.workspace-sidebar svg, .workspace-nav-icon svg, .rv-icon-button svg, .rv-profile-button svg { color: currentColor !important; stroke: currentColor !important; }
+.unified-page .rv-network-provider-grid .rv-provider-card-flat,
+.unified-page .rv-network-provider-grid .rv-provider-card-flat:hover:not(:disabled),
+.unified-page .rv-network-provider-grid .rv-provider-card-flat:focus-visible {
+  background: #191e27 !important;
+  background-color: #191e27 !important;
+  background-image: none !important;
+  border-color: #303947 !important;
+  box-shadow: 0 7px 18px rgba(0,0,0,.18) !important;
+  transform: none !important;
+}
+.unified-page .rv-network-provider-grid .rv-provider-card-flat:hover:not(:disabled) {
+  background: #202833 !important;
+  border-color: #22dc69 !important;
+  box-shadow: 0 10px 24px rgba(0,0,0,.3) !important;
+  transform: translateY(-3px) !important;
+}
+.unified-page .rv-network-provider-grid .rv-provider-card-flat .provider-card-title { color: #f4f6f8 !important; }
+.unified-page .rv-network-provider-grid .rv-provider-card-flat .provider-card-description { color: #a7afbd !important; }
+.unified-page .rv-network-provider-grid .rv-provider-card-flat .provider-card-stars { color: #ffd45a !important; }
+.unified-page .rv-network-provider-grid .rv-provider-card-flat .provider-badge {
+  border-color: #3b4655 !important;
+  background: #242c37 !important;
+  color: #c7d0db !important;
+}
+.unified-page .rv-network-provider-grid .rv-provider-card-flat > div:first-of-type > div:first-child { box-shadow: none !important; }
+.unified-page .rv-network-provider-grid .rv-provider-card-flat img { filter: drop-shadow(0 3px 8px rgba(0,0,0,.24)) !important; }
