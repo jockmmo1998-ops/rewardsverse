@@ -3349,3 +3349,61 @@ body, .app-shell-background { background-image: radial-gradient(ellipse at 76% -
   .rv-topbar-inner { padding-inline: 14px; }
   .workspace-main-content { min-height: calc(100dvh - 64px); }
 }
+
+/* Minimal light workspace: fix the old app-shell specificity collision first. */
+.app-shell > .workspace-sidebar {
+  position: fixed !important;
+  z-index: 90 !important;
+}
+html, body, #root, .app-shell, .app-shell-background, .app-shell-content {
+  background: #f6f8fb !important;
+  color: #172033 !important;
+}
+body, .app-shell-background {
+  background-image: linear-gradient(180deg, #ffffff 0%, #f6f8fb 72%, #f1f4f8 100%) !important;
+}
+.workspace-app-shell { background: #f6f8fb !important; }
+.workspace-sidebar {
+  background: #ffffff !important;
+  border-right: 1px solid #e3e8ef !important;
+  color: #172033 !important;
+  box-shadow: 8px 0 28px rgba(35, 50, 75, .04);
+}
+.workspace-sidebar-head, .workspace-sidebar-foot { border-color: #edf0f4 !important; }
+.workspace-brand .brand-mark { background: #eafaf3 !important; border-color: #b9ead3 !important; }
+.workspace-brand > div > span { color: #172033 !important; }
+.workspace-sidebar-scroll { scrollbar-color: #d9e1ea transparent; }
+.workspace-balance-card { border-color: #cceede !important; background: #f0fbf6 !important; }
+.workspace-balance-label, .workspace-nav-heading, .workspace-build-label { color: #8390a1 !important; }
+.workspace-balance-card strong { color: #172033 !important; }
+.workspace-balance-link { color: #148a5a !important; }
+.workspace-nav-item { color: #657287 !important; }
+.workspace-nav-item:hover { border-color: #e2e8f0 !important; background: #f7f9fc !important; color: #172033 !important; }
+.workspace-nav-item.is-active { border-color: #cceede !important; background: #eafaf3 !important; color: #087f50 !important; }
+.workspace-nav-item.is-active::before { background: #1aaa70 !important; }
+.workspace-nav-icon { background: #f3f5f8 !important; }
+.workspace-nav-item.is-active .workspace-nav-icon { background: #d8f5e7 !important; }
+.workspace-nav-meta { border-color: #b9ead3 !important; color: #148a5a !important; }
+.workspace-logout { color: #657287 !important; }
+.workspace-logout:hover { background: #fff1f2 !important; color: #c2414d !important; }
+.rv-site-header { background: rgba(255, 255, 255, .94) !important; border-bottom-color: #e3e8ef !important; box-shadow: 0 4px 18px rgba(35, 50, 75, .05) !important; }
+.rv-icon-button, .rv-profile-button { color: #536177 !important; }
+.rv-icon-button:hover, .rv-profile-button:hover, .rv-profile-button.is-open { border-color: #dce3eb !important; background: #f5f7fa !important; color: #172033 !important; }
+.rv-balance-pill { border-color: #b9ead3 !important; background: #f0fbf6 !important; color: #087f50 !important; }
+.rv-dropdown { border-color: #e1e7ef !important; background: #ffffff !important; box-shadow: 0 18px 40px rgba(35, 50, 75, .12) !important; color: #172033 !important; }
+.workspace-app-content, .workspace-main-content { background: transparent !important; }
+.dashboard-page.dashboard-layout-grid { max-width: 1220px !important; padding-top: 28px !important; }
+.reward-os-command-hero { border-color: #e1e7ef !important; background: #ffffff !important; box-shadow: 0 12px 30px rgba(35, 50, 75, .06) !important; }
+.reward-os-command-copy h1, .reward-os-balance-panel strong, .reward-os-next-panel strong { color: #172033 !important; }
+.reward-os-command-description, .reward-os-next-panel p, .reward-os-balance-panel small { color: #657287 !important; }
+.reward-os-balance-panel, .reward-os-next-panel { border-color: #e1e7ef !important; }
+.reward-os-balance-panel { background: #f0fbf6 !important; }
+.reward-os-next-panel { background: #f5f7fa !important; }
+.reward-os-secondary-action { border-color: #dce3eb !important; color: #536177 !important; }
+.dashboard-page.dashboard-layout-grid .dashboard-metric-card, .offer-marketplace, .rv-offer-shelf, .rv-community-activity { border-color: #e1e7ef !important; background: #ffffff !important; box-shadow: 0 8px 22px rgba(35, 50, 75, .045) !important; }
+.dashboard-page.dashboard-layout-grid .dashboard-metric-card:hover, .offer-card:hover { background: #f8fbfd !important; }
+.dashboard-kicker, .dashboard-metric-copy > strong, .rv-verified-feed-heading h2, .rv-offer-shelf-heading h2 { color: #172033 !important; }
+.dashboard-metric-copy > small, .rv-verified-feed-heading p { color: #8390a1 !important; }
+.dashboard-page .rv-partner-directory, .dashboard-page .provider-rail, .dashboard-page .weekly-progress-panel, .dashboard-page .rv-community-activity { display: none !important; }
+.app-footer { background: #ffffff !important; border-top-color: #e3e8ef !important; color: #657287 !important; }
+@media (max-width: 1120px) { .workspace-sidebar { box-shadow: 20px 0 45px rgba(35, 50, 75, .14) !important; } .workspace-sidebar-backdrop { background: rgba(23, 32, 51, .22) !important; } }

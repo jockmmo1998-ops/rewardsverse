@@ -1,5 +1,5 @@
 import type { LucideIcon } from 'lucide-react';
-import { Activity, CircleHelp, House, LogOut, Settings, ShieldCheck, Trophy, UserRound, Users, WalletCards, X, Zap } from 'lucide-react';
+import { Activity, CircleHelp, House, LogOut, Settings, ShieldCheck, UserRound, WalletCards, X, Zap } from 'lucide-react';
 import * as React from 'react';
 import { Link, useLocation } from 'react-router-dom';
 import { cn } from '@/lib/utils';
@@ -13,12 +13,6 @@ const primaryItems: NavItem[] = [
   { label: 'Earn rewards', path: '/offerwalls', icon: Zap, meta: 'LIVE' },
   { label: 'Activity', path: '/history', icon: Activity },
   { label: 'Wallet', path: '/wallet', icon: WalletCards },
-];
-
-const exploreItems: NavItem[] = [
-  { label: 'Leaderboard', path: '/leaderboard', icon: Trophy },
-  { label: 'Referrals', path: '/referrals', icon: Users },
-  { label: 'Achievements', path: '/achievements', icon: Trophy },
 ];
 
 export function AppSidebar({ open, onClose }: { open?: boolean; onClose?: () => void }) {
@@ -85,11 +79,6 @@ export function AppSidebar({ open, onClose }: { open?: boolean; onClose?: () => 
           <nav className="workspace-nav-group" aria-label="Workspace">
             <p className="workspace-nav-heading">Workspace</p>
             {primaryItems.map(renderItem)}
-          </nav>
-
-          <nav className="workspace-nav-group" aria-label="Explore">
-            <p className="workspace-nav-heading">Explore</p>
-            {exploreItems.map(renderItem)}
           </nav>
 
           <nav className="workspace-nav-group" aria-label="Account">
