@@ -230,7 +230,7 @@ export function LiveActivityBar() {
   return (
     <section className="live-activity-bar rv-live-ticker relative" onPointerDownCapture={inspectFromLiveBar} onClickCapture={inspectFromLiveBar} aria-label="Live verified activity" aria-live="polite">
       <div className="rv-live-ticker-inner">
-        <div className="live-activity-row-label rv-live-ticker-label"><span className="live-activity-status-dot" aria-hidden="true" /><span>Recent credits</span></div>
+        <div className="live-activity-row-label rv-live-ticker-label"><span className="live-activity-status-dot" aria-hidden="true" /><span>Live activity</span></div>
         <div className="rv-live-ticker-feed">
           {activities.isError
             ? <span className="live-activity-empty">{visualPreview ? 'Live activity is not connected in this visual preview' : 'Public activity is temporarily unavailable'}</span>
